@@ -36,7 +36,7 @@ const SECTIONS: LegalSection[] = [
       <li>make sure they are correct</li>
       <li>leave out any information about patients.</li>
     </ul>
-    <p>We may send a code to your phone or email to check that it is yours. Sending a request does not commit you to buying anything, and does not commit us to supply.</p>
+    <p>We check that the telephone number and email address you give are written correctly. Sending a request does not commit you to buying anything, and does not commit us to supply.</p>
   </> },
   { id: "acceptable-use", h: "Using the site fairly", body: <>
     <p>You must not:</p>

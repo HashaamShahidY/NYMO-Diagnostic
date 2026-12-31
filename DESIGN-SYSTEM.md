@@ -117,5 +117,6 @@ in one place for every site.
 - Screens use made-up patients, say so, and never name a medicine.
 - Photographs show ordinary men and clinicians talking. No gyms, bodies, syringes, pills or flexed muscles.
 - Results always need a clinician. The AI drafts; it never diagnoses or decides treatment.
-- The demo form says it is for healthcare businesses only.
+- The demo form has no highlighted note (NYMO, 31 December 2026). That NYMO does not book tests or explain
+  results is in the footer notice on every page.
 - "Works with" shows each company’s own logo.
